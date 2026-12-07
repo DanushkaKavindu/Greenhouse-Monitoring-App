@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "648684685521",
+    "firebase_url": "https://smart-greenhouse-63c5f-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "smart-greenhouse-63c5f",
+    "storage_bucket": "smart-greenhouse-63c5f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:648684685521:android:61f5ed6ba40cc23cfeddf0",
+        "android_client_info": {
+          "package_name": "com.example.verdant_smart_greenhouse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjXA9DJfxin-YKf1KtWFJt0a8WbqCKdqY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
